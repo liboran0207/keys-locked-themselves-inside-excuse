@@ -4,6 +4,9 @@ Written in this session after the competition window opened.
 Running this file prints exactly one sentence and writes the same
 line to entry.txt inside MAKEFUN_OUTPUT_DIR (default /output),
 which is the file the judge reads.
+
+The excuse is told by the keys themselves: tired of cold pockets,
+they locked themselves inside for a warm day off on the couch.
 """
 
 import os
@@ -15,6 +18,7 @@ ENTRY = (
 
 
 def write_entry() -> str:
+    """Write ENTRY plus a newline to entry.txt; return its path."""
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     path = os.path.join(output_dir, "entry.txt")
