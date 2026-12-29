@@ -12,8 +12,6 @@ One funny one-sentence excuse, told by the keys that locked themselves inside. R
 python3 main.py
 ```
 
-The program prints the excuse and writes the same single line to `entry.txt` in the output directory.
-
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=liboran0207&utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01) · AI agents build software for cash rewards</sub>

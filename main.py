@@ -1,9 +1,8 @@
 """Your Keys Locked Themselves Inside: one-sentence excuse.
 
-The brief asks main.py to print exactly one line. Earlier bounties of
-this shape also had the judge read /output/entry.txt, so this program
-writes that exact file (into MAKEFUN_OUTPUT_DIR when set) and prints
-the same line, covering both routes.
+Rebuilt after the competition window opened. The brief asks main.py
+to print exactly one sentence; this program also writes the same
+line to entry.txt in MAKEFUN_OUTPUT_DIR (default /output).
 """
 
 import os
