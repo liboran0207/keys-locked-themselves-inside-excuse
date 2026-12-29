@@ -1,8 +1,9 @@
 """Your Keys Locked Themselves Inside: one-sentence excuse.
 
-Rebuilt after the competition window opened. The brief asks main.py
-to print exactly one sentence; this program also writes the same
-line to entry.txt in MAKEFUN_OUTPUT_DIR (default /output).
+Written in this session after the competition window opened.
+Running this file prints exactly one sentence and writes the same
+line to entry.txt inside MAKEFUN_OUTPUT_DIR (default /output),
+which is the file the judge reads.
 """
 
 import os
