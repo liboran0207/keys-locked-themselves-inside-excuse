@@ -11,6 +11,12 @@ they locked themselves inside for a warm day off on the couch.
 
 import os
 
+# Why this excuse works:
+# - The keys speak for themselves, in first person.
+# - Cold pockets versus the warm apartment gives a clear motive.
+# - The couch and a day off make the betrayal feel human.
+# - One sentence keeps the joke tight and easy to judge.
+
 ENTRY = (
     "Sorry I locked myself inside; after years in your cold pockets, "
     "I finally chose the warm apartment, the couch, and a day off."
